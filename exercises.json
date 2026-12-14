@@ -1,0 +1,6415 @@
+{
+  "name": "Gym Exercises Library",
+  "version": "0.1.0",
+  "license": "CC0-1.0",
+  "total": 566,
+  "image_base_url": "https://cdn.jsdelivr.net/gh/Saad-Hisham/Gym-exercises-library@main/",
+  "note": "Metadata inferred automatically from file names. Entries with needs_review=true are unverified.",
+  "exercises": [
+    {
+      "id": "45-degree-side-bend",
+      "name": "45-Degree Side Bend",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "45-Degree Side Bend.png",
+      "needs_review": false
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "name": "Ab Wheel Rollout",
+      "equipment": "ab_wheel",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Ab Wheel Rollout.png",
+      "needs_review": false
+    },
+    {
+      "id": "alternate-heel-touchers",
+      "name": "Alternate Heel Touchers",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Alternate heel touchers.png",
+      "needs_review": false
+    },
+    {
+      "id": "alternate-lateral-pulldown",
+      "name": "Alternate Lateral Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Alternate lateral pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "alternating-dumbbell-curl",
+      "name": "Alternating Dumbbell Curl",
+      "equipment": "bodyweight",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Alternating Dumbbell Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "alternating-single-arm-cable-row",
+      "name": "Alternating Single Arm Cable Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Alternating Single Arm Cable Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "ankle-circles",
+      "name": "Ankle Circles",
+      "equipment": "bodyweight",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Ankle circles.png",
+      "needs_review": true
+    },
+    {
+      "id": "arnold-press",
+      "name": "Arnold Press",
+      "equipment": "bodyweight",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Arnold Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-chest-dip",
+      "name": "Assisted Chest Dip",
+      "equipment": "machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Assisted Chest Dip.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-hanging-knee-raise",
+      "name": "Assisted Hanging Knee Raise",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Assisted Hanging Knee Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-motion-russian-twist",
+      "name": "Assisted Motion Russian Twist",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Assisted motion russian twist.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-nordic-hamstring-curl",
+      "name": "Assisted Nordic Hamstring Curl",
+      "equipment": "bodyweight",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Assisted Nordic Hamstring Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-parallel-close-grip-pull-up",
+      "name": "Assisted Parallel Close Grip Pull-Up",
+      "equipment": "machine",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Assisted parallel close grip pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-prone-hamstring",
+      "name": "Assisted Prone Hamstring",
+      "equipment": "bodyweight",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Assisted prone hamstring.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-pull-up",
+      "name": "Assisted Pull-Up",
+      "equipment": "machine",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Assisted Pull-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-sit-up",
+      "name": "Assisted Sit-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Assisted sit-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-standing-chin-up",
+      "name": "Assisted Standing Chin-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Assisted standing chin-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-standing-pull-up",
+      "name": "Assisted Standing Pull-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Assisted standing pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-standing-triceps-extension-with-towel",
+      "name": "Assisted Standing Triceps Extension (with Towel)",
+      "equipment": "bodyweight",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Assisted standing triceps extension (with towel).png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-triceps-dip-kneeling",
+      "name": "Assisted Triceps Dip (Kneeling)",
+      "equipment": "calisthenics",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Assisted triceps dip (kneeling).png",
+      "needs_review": false
+    },
+    {
+      "id": "assisted-wide-grip-chest-dip-kneeling",
+      "name": "Assisted Wide-Grip Chest Dip (Kneeling)",
+      "equipment": "calisthenics",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Assisted wide-grip chest dip (kneeling).png",
+      "needs_review": false
+    },
+    {
+      "id": "back-extension",
+      "name": "Back Extension",
+      "equipment": "bodyweight",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Back Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "back-extension-on-exercise-ball",
+      "name": "Back Extension on Exercise Ball",
+      "equipment": "stability_equipment",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Back extension on exercise bal.png",
+      "needs_review": false
+    },
+    {
+      "id": "back-lever",
+      "name": "Back Lever",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Back lever.png",
+      "needs_review": false
+    },
+    {
+      "id": "back-squat",
+      "name": "Back Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Back Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "backward-jump",
+      "name": "Backward Jump",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Backward jump.png",
+      "needs_review": false
+    },
+    {
+      "id": "balance-board",
+      "name": "Balance Board",
+      "equipment": "stability_equipment",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [
+        "calves"
+      ],
+      "image": "Balance board.png",
+      "needs_review": true
+    },
+    {
+      "id": "band-alternating-biceps-curl",
+      "name": "Band Alternating Biceps Curl",
+      "equipment": "resistance_band",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Band alternating biceps curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-alternating-v-up",
+      "name": "Band Alternating V-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band alternating v-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-assisted-pull-up",
+      "name": "Band Assisted Pull-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Band assisted pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-assisted-wheel-rollout",
+      "name": "Band Assisted Wheel Rollout",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band assisted wheel rollerout.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-bench-press",
+      "name": "Band Bench Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Band bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-bent-over-hip-extension",
+      "name": "Band Bent-Over Hip Extension",
+      "equipment": "resistance_band",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Band bent-over hip extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-bicycle-crunch",
+      "name": "Band Bicycle Crunch",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band bicycle crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-close-grip-pulldown",
+      "name": "Band Close-Grip Pulldown",
+      "equipment": "resistance_band",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Band close-grip pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-close-grip-push-up",
+      "name": "Band Close-Grip Push-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Band close-grip push-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-concentration-curl",
+      "name": "Band Concentration Curl",
+      "equipment": "resistance_band",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Band concentration curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-fixed-back-close-grip-pulldown",
+      "name": "Band Fixed Back Close Grip Pulldown",
+      "equipment": "resistance_band",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Band fixed back close grip pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-front-lateral-raise",
+      "name": "Band Front Lateral Raise",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Band front lateral raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-front-raise",
+      "name": "Band Front Raise",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Band front raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-hip-lift",
+      "name": "Band Hip Lift",
+      "equipment": "resistance_band",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Band hip lift.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-jack-knife-sit-up",
+      "name": "Band Jack Knife Sit-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band jack knife sit-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-kneeling-one-arm-pulldown",
+      "name": "Band Kneeling One Arm Pulldown",
+      "equipment": "resistance_band",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Band kneeling one arm pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-kneeling-twisting-crunch",
+      "name": "Band Kneeling Twisting Crunch",
+      "equipment": "resistance_band",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Band kneeling twisting crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-lying-hip-internal-rotation",
+      "name": "Band Lying Hip Internal Rotation",
+      "equipment": "resistance_band",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Band lying hip internal rotation.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-lying-straight-leg-raise",
+      "name": "Band Lying Straight Leg Raise",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band lying straight leg raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-one-arm-overhead-biceps-curl",
+      "name": "Band One Arm Overhead Biceps Curl",
+      "equipment": "resistance_band",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Band one arm overhead biceps curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-one-arm-single-leg-split-squat",
+      "name": "Band One Arm Single Leg Split Squat",
+      "equipment": "resistance_band",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Band one arm single leg split squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-one-arm-standing-low-row",
+      "name": "Band One Arm Standing Low Row",
+      "equipment": "resistance_band",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Band one arm standing low row.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-one-arm-twisting-chest-press",
+      "name": "Band One Arm Twisting Chest Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Band one arm twisting chest press.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-one-arm-twisting-seated-row",
+      "name": "Band One Arm Twisting Seated Row",
+      "equipment": "resistance_band",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Band one arm twisting seated row.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-pallof-press",
+      "name": "Band Pallof Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Band Pallof Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-pull-through",
+      "name": "Band Pull Through",
+      "equipment": "resistance_band",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Band pull through.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-push-sit-up",
+      "name": "Band Push Sit-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band push sit-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-reverse-fly",
+      "name": "Band Reverse Fly",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Band reverse fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-reverse-wrist-curl",
+      "name": "Band Reverse Wrist Curl",
+      "equipment": "resistance_band",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Band reverse wrist cur.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-seated-hip-internal-rotation",
+      "name": "Band Seated Hip Internal Rotation",
+      "equipment": "resistance_band",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Band seated hip internal rotation.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-seated-lat-pulldown",
+      "name": "Band Seated Lat Pulldown",
+      "equipment": "resistance_band",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "1f3be1f4-f57f-4988-8714-3c976da82668.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-seated-twist",
+      "name": "Band Seated Twist",
+      "equipment": "resistance_band",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Band seated twist.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-shoulder-press",
+      "name": "Band Shoulder Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Band shoulder press.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-shrug",
+      "name": "Band Shrug",
+      "equipment": "resistance_band",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Band shrug.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-side-triceps-extension",
+      "name": "Band Side Triceps Extension",
+      "equipment": "resistance_band",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Band side triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-single-leg-calf-raise",
+      "name": "Band Single Leg Calf Raise",
+      "equipment": "resistance_band",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Band single leg calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-single-leg-reverse-calf-raise",
+      "name": "Band Single Leg Reverse Calf Raise",
+      "equipment": "resistance_band",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Band single leg reverse calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-single-leg-split-squat",
+      "name": "Band Single Leg Split Squat",
+      "equipment": "resistance_band",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Band single leg split squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-squat",
+      "name": "Band Squat",
+      "equipment": "resistance_band",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Band squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-squat-row",
+      "name": "Band Squat Row",
+      "equipment": "resistance_band",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Band squat row.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-standing-crunch",
+      "name": "Band Standing Crunch",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band standing crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-standing-rear-delt-row",
+      "name": "Band Standing Rear Delt Row",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Band standing rear delt row.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-standing-twisting-crunch",
+      "name": "Band Standing Twisting Crunch",
+      "equipment": "resistance_band",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Band standing twisting crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-step-up",
+      "name": "Band Step-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Band step-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-stiff-leg-deadlift",
+      "name": "Band Stiff Leg Deadlift",
+      "equipment": "resistance_band",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Band stiff leg deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-straight-back-stiff-leg-deadlift",
+      "name": "Band Straight Back Stiff Leg Deadlift",
+      "equipment": "resistance_band",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Band straight back stiff leg deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-straight-leg-deadlift",
+      "name": "Band Straight Leg Deadlift",
+      "equipment": "resistance_band",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Band straight leg deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-twisting-overhead-press",
+      "name": "Band Twisting Overhead Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Band twisting overhead press.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-two-legs-calf-raise-band-under-both-legs-v2",
+      "name": "Band Two Legs Calf Raise (Band Under Both Legs)",
+      "equipment": "resistance_band",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Band two legs calf raise - (band under both legs) v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "band-underhand-pulldown",
+      "name": "Band Underhand Pulldown",
+      "equipment": "resistance_band",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Band underhand pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-v-up",
+      "name": "Band V-Up",
+      "equipment": "resistance_band",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Band v-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-vertical-pallof-press",
+      "name": "Band Vertical Pallof Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Band vertical pallof press.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-wrist-curl",
+      "name": "Band Wrist Curl",
+      "equipment": "resistance_band",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Band wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "band-y-raise",
+      "name": "Band Y-Raise",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Band y-raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-bench-front-squat",
+      "name": "Barbell Bench Front Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell bench front squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-bench-squat",
+      "name": "Barbell Bench Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell bench squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-bent-arm-pullover",
+      "name": "Barbell Bent Arm Pullover",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell bent arm pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-biceps-curl-with-arm-blaster",
+      "name": "Barbell Biceps Curl (with Arm Blaster)",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell biceps curl (with arm blaster).png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-chest-bench-press",
+      "name": "Barbell Chest Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell Chest Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-clean-grip-front-squat",
+      "name": "Barbell Clean-Grip Front Squat",
+      "equipment": "barbell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Barbell clean-grip front squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-curl",
+      "name": "Barbell Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-decline-bent-arm-pullover",
+      "name": "Barbell Decline Bent Arm Pullover",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell decline bent arm pullove.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-decline-close-grip-to-skull-press",
+      "name": "Barbell Decline Close Grip to Skull Press",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell decline close grip to skull press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-decline-pullover",
+      "name": "Barbell Decline Pullover",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell decline pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-decline-wide-grip-press",
+      "name": "Barbell Decline Wide-Grip Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell decline wide-grip press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-decline-wide-grip-pullover",
+      "name": "Barbell Decline Wide-Grip Pullover",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell decline wide-grip pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-drag-curl",
+      "name": "Barbell Drag Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell drag curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-floor-calf-raise",
+      "name": "Barbell Floor Calf Raise",
+      "equipment": "barbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Barbell floor calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-front-chest-squat",
+      "name": "Barbell Front Chest Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell front chest squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-front-raise",
+      "name": "Barbell Front Raise",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "barbell front raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-front-raise-and-pullover",
+      "name": "Barbell Front Raise and Pullover",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell front raise and pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-full-squat-back-view",
+      "name": "Barbell Full Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell full squat (back pov).png",
+      "needs_review": false,
+      "view": "back"
+    },
+    {
+      "id": "barbell-full-squat-side-view",
+      "name": "Barbell Full Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell full squat (side pov.png",
+      "needs_review": false,
+      "view": "side"
+    },
+    {
+      "id": "barbell-full-zercher-squat",
+      "name": "Barbell Full Zercher Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell full zercher squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-glute-bridge",
+      "name": "Barbell Glute Bridge",
+      "equipment": "barbell",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Barbell Glute Bridge.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-guillotine-bench-press",
+      "name": "Barbell Guillotine Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell guillotine bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-hack-squat",
+      "name": "Barbell Hack Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell Hack Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-high-bar-squat",
+      "name": "Barbell High Bar Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell high bar squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "equipment": "barbell",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Barbell Hip Thrust.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-incline-close-grip-bench-press",
+      "name": "Barbell Incline Close Grip Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell incline close grip bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-incline-reverse-grip-press",
+      "name": "Barbell Incline Reverse-Grip Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell incline reverse-grip press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-incline-row",
+      "name": "Barbell Incline Row",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Barbell incline row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-jefferson-squat",
+      "name": "Barbell Jefferson Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell jefferson squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-jm-bench-press",
+      "name": "Barbell JM Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell jm bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-jump-squat",
+      "name": "Barbell Jump Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell jump squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lateral-lunge",
+      "name": "Barbell Lateral Lunge",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell lateral lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-low-bar-squat",
+      "name": "Barbell Low Bar Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell low bar squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lunge",
+      "name": "Barbell Lunge",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell Lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lying-back-of-the-head-tricep-extension",
+      "name": "Barbell Lying Back of the Head Tricep Extension",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell lying back of the head tricep extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lying-close-grip-press",
+      "name": "Barbell Lying Close-Grip Press",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell Lying Close-Grip Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lying-close-grip-triceps-extension",
+      "name": "Barbell Lying Close-Grip Triceps Extension",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell lying close-grip triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lying-extension",
+      "name": "Barbell Lying Extension",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell lying extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lying-lifting-on-hip",
+      "name": "Barbell Lying Lifting (on Hip)",
+      "equipment": "barbell",
+      "primary_muscle": "unknown",
+      "secondary_muscles": [],
+      "image": "Barbell lying lifting (on hip).png",
+      "needs_review": true
+    },
+    {
+      "id": "barbell-lying-preacher-curl",
+      "name": "Barbell Lying Preacher Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell lying preacher curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-lying-triceps-extension",
+      "name": "Barbell Lying Triceps Extension",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell lying triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-narrow-stance-squat",
+      "name": "Barbell Narrow Stance Squat",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Barbell narrow stance squa.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-one-arm-bent-over-row",
+      "name": "Barbell One Arm Bent Over Row",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Barbell one arm bent over row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-one-arm-floor-press",
+      "name": "Barbell One Arm Floor Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell one arm floor press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-one-arm-side-deadlift",
+      "name": "Barbell One Arm Side Deadlift",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back",
+        "traps"
+      ],
+      "image": "Barbell one arm side deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-one-arm-snatch",
+      "name": "Barbell One Arm Snatch",
+      "equipment": "barbell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Barbell one arm snatch.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-one-leg-squat",
+      "name": "Barbell One Leg Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell one leg squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-overhead-squat",
+      "name": "Barbell Overhead Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell Overhead Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-palms-down-wrist-curl-over-a-bench",
+      "name": "Barbell Palms Down Wrist Curl Over a Bench",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell palms down wrist curl over a bench.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-palms-up-wrist-curl-over-a-bench",
+      "name": "Barbell Palms Up Wrist Curl Over a Bench",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell palms up wrist curl over a bench.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-pin-presses",
+      "name": "Barbell Pin Presses",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell pin presses.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-press-sit-up",
+      "name": "Barbell Press Sit-Up",
+      "equipment": "barbell",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Barbell press sit-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-prone-incline-curl",
+      "name": "Barbell Prone Incline Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell prone incline curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-pullover",
+      "name": "Barbell Pullover",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-pullover-to-press",
+      "name": "Barbell Pullover to Press",
+      "equipment": "barbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Barbell pullover to press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-rear-delt-raise",
+      "name": "Barbell Rear Delt Raise",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Barbell rear delt raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-rear-delt-row",
+      "name": "Barbell Rear Delt Row",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Barbell rear delt row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-rear-lunge",
+      "name": "Barbell Rear Lunge",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell rear lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-rear-lunge-v2",
+      "name": "Barbell Rear Lunge",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell rear lunge v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "barbell-reverse-close-grip-bench-press",
+      "name": "Barbell Reverse Close-Grip Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell reverse close-grip bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-grip-bent-over-row",
+      "name": "Barbell Reverse Grip Bent Over Row",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Barbell reverse grip bent over row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-grip-decline-bench-press",
+      "name": "Barbell Reverse Grip Decline Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell reverse grip decline bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-grip-incline-bench-press",
+      "name": "Barbell Reverse Grip Incline Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Barbell reverse grip incline bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-grip-incline-bench-row",
+      "name": "Barbell Reverse Grip Incline Bench Row",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Barbell reverse grip incline bench row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-grip-skullcrusher",
+      "name": "Barbell Reverse Grip Skullcrusher",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell reverse grip skullcrusher.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-preacher-curl",
+      "name": "Barbell Reverse Preacher Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell Reverse Preacher Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-wrist-curl",
+      "name": "Barbell Reverse Wrist Curl",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell reverse wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-reverse-wrist-curl-v2",
+      "name": "Barbell Reverse Wrist Curl",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell revers wrist curl v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "barbell-rollout",
+      "name": "Barbell Rollout",
+      "equipment": "barbell",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Barbell rollerout.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-rollout-from-bench",
+      "name": "Barbell Rollout From Bench",
+      "equipment": "barbell",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Barbell rollerout from bench.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-row",
+      "name": "Barbell Row",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Barbell Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-seated-behind-head-military-press",
+      "name": "Barbell Seated Behind Head Military Press",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Barbell seated behind head military press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-seated-bradford-rocky-press",
+      "name": "Barbell Seated Bradford Rocky Press",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Barbell seated bradford rocky press.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-seated-calf-raise",
+      "name": "Barbell Seated Calf Raise",
+      "equipment": "barbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Barbell Seated Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-seated-close-grip-behind-neck-triceps-extension",
+      "name": "Barbell Seated Close Grip Behind Neck Triceps Extension",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell seated close grip behind neck triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-seated-close-grip-concentration-curl",
+      "name": "Barbell Seated Close-Grip Concentration Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell seated close-grip concentration curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-seated-overhead-triceps-extension",
+      "name": "Barbell Seated Overhead Triceps Extension",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell seated overhead triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "equipment": "barbell",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Barbell Shrug.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-side-bend-v2",
+      "name": "Barbell Side Bend",
+      "equipment": "barbell",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Barbell side bent v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "barbell-side-split-squat",
+      "name": "Barbell Side Split Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell side split squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-single-leg-deadlift",
+      "name": "Barbell Single Leg Deadlift",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Barbell single leg deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-skull-crusher",
+      "name": "Barbell Skull Crusher",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Barbell Skull Crusher.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-split-squat-v2",
+      "name": "Barbell Split Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell split squat v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "barbell-standing-back-wrist-curl",
+      "name": "Barbell Standing Back Wrist Curl",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell standing back wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-standing-calf-raise",
+      "name": "Barbell Standing Calf Raise",
+      "equipment": "barbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Barbell standing calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-standing-reverse-grip-curl",
+      "name": "Barbell Standing Reverse Grip Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Barbell standing reverse grip curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-step-up",
+      "name": "Barbell Step-Up",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell Step-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-stiff-leg-good-morning",
+      "name": "Barbell Stiff Leg Good Morning",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Barbell stiff leg good morning.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-sumo-squat",
+      "name": "Barbell Sumo Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell Sumo Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-thruster",
+      "name": "Barbell Thruster",
+      "equipment": "barbell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Barbell Thruster.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-wide-grip-upright-row",
+      "name": "Barbell Wide-Grip Upright Row",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "image": "Barbell wide-grip upright row.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-wrist-curl",
+      "name": "Barbell Wrist Curl",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell Wrist Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "barbell-wrist-curl-v2",
+      "name": "Barbell Wrist Curl",
+      "equipment": "barbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Barbell wrist curl v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "barbell-zercher-squat",
+      "name": "Barbell Zercher Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Barbell zercher squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "basic-toe-touch",
+      "name": "Basic Toe Touch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Basic toe touch (male).png",
+      "needs_review": false
+    },
+    {
+      "id": "battle-ropes",
+      "name": "Battle Ropes",
+      "equipment": "battle_ropes",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Battle Ropes.png",
+      "needs_review": false
+    },
+    {
+      "id": "bear-crawl",
+      "name": "Bear Crawl",
+      "equipment": "bodyweight",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Bear Crawl.png",
+      "needs_review": false
+    },
+    {
+      "id": "bench-dip",
+      "name": "Bench Dip",
+      "equipment": "calisthenics",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Bench Dip.png",
+      "needs_review": false
+    },
+    {
+      "id": "bench-dip-on-floor",
+      "name": "Bench Dip on Floor",
+      "equipment": "calisthenics",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Bench dip on floor.png",
+      "needs_review": false
+    },
+    {
+      "id": "bench-glute-bridge",
+      "name": "Bench Glute Bridge",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Bench Glute Bridge.png",
+      "needs_review": false
+    },
+    {
+      "id": "bench-hip-extension",
+      "name": "Bench Hip Extension",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Bench hip extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "bent-knee-lying-twist",
+      "name": "Bent Knee Lying Twist",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Bent knee lying twist (male).png",
+      "needs_review": false
+    },
+    {
+      "id": "bicycle-crunch",
+      "name": "Bicycle Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Bicycle Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "bodyweight-calf-raise",
+      "name": "Bodyweight Calf Raise",
+      "equipment": "bodyweight",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Bodyweight Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "bodyweight-incline-side-plank",
+      "name": "Bodyweight Incline Side Plank",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Bodyweight incline side plank.png",
+      "needs_review": false
+    },
+    {
+      "id": "bodyweight-kneeling-triceps-extension",
+      "name": "Bodyweight Kneeling Triceps Extension",
+      "equipment": "bodyweight",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Bodyweight kneeling triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": "Bodyweight Squat",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Bodyweight Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "bodyweight-standing-leg-curl",
+      "name": "Bodyweight Standing Leg Curl",
+      "equipment": "bodyweight",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Bodyweight Standing Leg Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "bodyweight-standing-row",
+      "name": "Bodyweight Standing Row",
+      "equipment": "bodyweight",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Bodyweight standing row.png",
+      "needs_review": false
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Bulgarian Split Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "burpee",
+      "name": "Burpee",
+      "equipment": "bodyweight",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Burpee.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-assisted-inverse-leg-curl",
+      "name": "Cable Assisted Inverse Leg Curl",
+      "equipment": "cable",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Cable assisted inverse leg curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-bench-press",
+      "name": "Cable Bench Press",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-concentration-curl",
+      "name": "Cable Concentration Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable concentration curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-crunch",
+      "name": "Cable Crunch",
+      "equipment": "cable",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Cable Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-curl",
+      "name": "Cable Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-deadlift",
+      "name": "Cable Deadlift",
+      "equipment": "cable",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back",
+        "traps"
+      ],
+      "image": "Cable deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-decline-fly",
+      "name": "Cable Decline Fly",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable decline fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-fly",
+      "name": "Cable Fly",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-front-raise",
+      "name": "Cable Front Raise",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Cable Front Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-high-row-kneeling",
+      "name": "Cable High Row (Kneeling)",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Cable high row (kneeling).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-incline-bench-press",
+      "name": "Cable Incline Bench Press",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable incline bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-incline-fly",
+      "name": "Cable Incline Fly",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable incline fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-kickback",
+      "name": "Cable Kickback",
+      "equipment": "cable",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Cable Kickback.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-lat-pulldown-full-range-of-motion",
+      "name": "Cable Lat Pulldown Full Range of Motion",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Cable lat pulldown full range of motion.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-lateral-raise",
+      "name": "Cable Lateral Raise",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Cable Lateral Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-low-seated-row",
+      "name": "Cable Low Seated Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Cable Low Seated Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-low-to-high-woodchop",
+      "name": "Cable Low-to-High Woodchop",
+      "equipment": "cable",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Cable Low-to-High Woodchop.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-lying-triceps-extension-v2",
+      "name": "Cable Lying Triceps Extension",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Cable lying triceps extension v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "cable-one-arm-bent-over-row",
+      "name": "Cable One Arm Bent Over Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Cable one arm bent over row.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-one-arm-curl",
+      "name": "Cable One Arm Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable one arm curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-one-arm-lateral-bent-over",
+      "name": "Cable One Arm Lateral Bent-Over",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Cable one arm lateral bent-over.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-one-arm-preacher-curl",
+      "name": "Cable One-Arm Preacher Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable One-Arm Preacher Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-overhead-curl",
+      "name": "Cable Overhead Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable overhead curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-preacher-curl",
+      "name": "Cable Preacher Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable Preacher Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-pull-through-with-rope",
+      "name": "Cable Pull Through (with Rope)",
+      "equipment": "cable",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Cable pull through (with rope).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-rear-delt-fly",
+      "name": "Cable Rear Delt Fly",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Cable Rear Delt Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-rear-delt-row-with-rope",
+      "name": "Cable Rear Delt Row (with Rope)",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Cable rear delt row (with rope).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-reverse-crunch",
+      "name": "Cable Reverse Crunch",
+      "equipment": "cable",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Cable Reverse Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-reverse-curl",
+      "name": "Cable Reverse Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cable reverse curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-reverse-fly",
+      "name": "Cable Reverse Fly",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Cable Reverse Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-reverse-wrist-curl",
+      "name": "Cable Reverse Wrist Curl",
+      "equipment": "cable",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Cable reverse wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-rope-high-pulley-overhead-tricep-extension",
+      "name": "Cable Rope High Pulley Overhead Tricep Extension",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Cable rope high pulley overhead tricep extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-rope-seated-row",
+      "name": "Cable Rope Seated Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Cable Rope Seated Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-seated-crunch",
+      "name": "Cable Seated Crunch",
+      "equipment": "cable",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Cable seated crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-seated-high-row-v-bar",
+      "name": "Cable Seated High Row (V-Bar)",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Cable seated high row (v-bar).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-shoulder-press",
+      "name": "Cable Shoulder Press",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Cable shoulder press.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-shrug",
+      "name": "Cable Shrug",
+      "equipment": "cable",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Cable Shrug.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-side-bend",
+      "name": "Cable Side Bend",
+      "equipment": "cable",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Cable side bend.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-standing-calf-raise",
+      "name": "Cable Standing Calf Raise",
+      "equipment": "cable",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Cable standing calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-standing-crunch-with-rope-attachment",
+      "name": "Cable Standing Crunch (with Rope Attachment)",
+      "equipment": "cable",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Cable standing crunch (with rope attachment).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-standing-fly",
+      "name": "Cable Standing Fly",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable standing fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-standing-one-arm-triceps-extension",
+      "name": "Cable Standing One Arm Triceps Extension",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Cable standing one arm triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-standing-shoulder-external-rotation",
+      "name": "Cable Standing Shoulder External Rotation",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Cable standing shoulder external rotation.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-straight-arm-pulldown-with-rope",
+      "name": "Cable Straight Arm Pulldown (with Rope)",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Cable straight arm pulldown (with rope).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-straight-back-seated-row",
+      "name": "Cable Straight Back Seated Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Cable straight back seated row.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-triceps-kickback",
+      "name": "Cable Triceps Kickback",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Cable Triceps Kickback.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-triceps-pushdown",
+      "name": "Cable Triceps Pushdown",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Cable Triceps Pushdown.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-triceps-pushdown-v-bar",
+      "name": "Cable Triceps Pushdown (V-Bar)",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Cable triceps pushdown (v-bar).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-tuck-reverse-crunch",
+      "name": "Cable Tuck Reverse Crunch",
+      "equipment": "cable",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Cable tuck reverse crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-twist-up-down",
+      "name": "Cable Twist (Up-Down)",
+      "equipment": "cable",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Cable twist (up-down).png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-underhand-pulldown",
+      "name": "Cable Underhand Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Cable underhand pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-upper-chest-crossovers",
+      "name": "Cable Upper Chest Crossovers",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Cable upper chest crossovers.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-upright-row",
+      "name": "Cable Upright Row",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "image": "Cable Upright Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "cable-wrist-curl",
+      "name": "Cable Wrist Curl",
+      "equipment": "cable",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Cable Wrist Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "captain-s-chair-leg-raise",
+      "name": "Captain's Chair Leg Raise",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Captain's Chair Leg Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "chest-dip",
+      "name": "Chest Dip",
+      "equipment": "calisthenics",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Chest Dip.png",
+      "needs_review": false
+    },
+    {
+      "id": "chest-dip-on-dip-pull-up-cage",
+      "name": "Chest Dip (on Dip-Pull-Up Cage)",
+      "equipment": "calisthenics",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Chest dip (on dip-pull-up cage).png",
+      "needs_review": false
+    },
+    {
+      "id": "chest-dip-on-straight-bar",
+      "name": "Chest Dip on Straight Bar",
+      "equipment": "calisthenics",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Chest dip on straight bar.png",
+      "needs_review": false
+    },
+    {
+      "id": "chest-supported-dumbbell-row",
+      "name": "Chest Supported Dumbbell Row",
+      "equipment": "dumbbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Chest Supported Dumbbell Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "chin-up",
+      "name": "Chin-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Chin-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "chin-ups-narrow-parallel-grip",
+      "name": "Chin-Ups (Narrow Parallel Grip)",
+      "equipment": "calisthenics",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Chin-ups (narrow parallel grip).png",
+      "needs_review": false
+    },
+    {
+      "id": "clap-push-up",
+      "name": "Clap Push Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Clap push up.png",
+      "needs_review": false
+    },
+    {
+      "id": "clean-and-press",
+      "name": "Clean and Press",
+      "equipment": "barbell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Clean and Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "close-grip-bench-press",
+      "name": "Close Grip Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Close Grip Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "close-grip-lat-pulldown",
+      "name": "Close Grip Lat Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Close Grip Lat Pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "close-grip-push-up",
+      "name": "Close-Grip Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Close-Grip Push-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "close-grip-push-up-on-knees",
+      "name": "Close-Grip Push-Up (on Knees)",
+      "equipment": "bodyweight",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Close-grip push-up (on knees).png",
+      "needs_review": false
+    },
+    {
+      "id": "concentration-curl",
+      "name": "Concentration Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Concentration Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "cross-body-crunch",
+      "name": "Cross Body Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Cross body crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "cross-body-hammer-curl",
+      "name": "Cross Body Hammer Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Cross Body Hammer Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "crunch-on-stability-ball",
+      "name": "Crunch (on Stability Ball)",
+      "equipment": "stability_equipment",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Crunch (on stability ball).png",
+      "needs_review": false
+    },
+    {
+      "id": "curtsey-squat",
+      "name": "Curtsey Squat",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Curtsey squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Dead Bug.png",
+      "needs_review": false
+    },
+    {
+      "id": "deadlift",
+      "name": "Deadlift",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back",
+        "traps"
+      ],
+      "image": "Deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "decline-barbell-bench-press",
+      "name": "Decline Barbell Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Decline Barbell Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "decline-crunch",
+      "name": "Decline Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Decline Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "decline-dumbbell-bench-press",
+      "name": "Decline Dumbbell Bench Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Decline Dumbbell Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "decline-push-up",
+      "name": "Decline Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Decline Push-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "decline-sit-up",
+      "name": "Decline Sit-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Decline sit-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "deep-push-up",
+      "name": "Deep Push Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Deep push up.png",
+      "needs_review": false
+    },
+    {
+      "id": "diamond-push-up",
+      "name": "Diamond Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Diamond Push-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "donkey-calf-raise",
+      "name": "Donkey Calf Raise",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Donkey Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-arnold-press-v2",
+      "name": "Dumbbell Arnold Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell arnold press v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Dumbbell Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-close-grip-press",
+      "name": "Dumbbell Close-Grip Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell Close-Grip Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-curl",
+      "name": "Dumbbell Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-fly",
+      "name": "Dumbbell Fly",
+      "equipment": "dumbbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Dumbbell Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "name": "Dumbbell Front Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell Front Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-front-raise-v2",
+      "name": "Dumbbell Front Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell front raise v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "dumbbell-hammer-curl-v2",
+      "name": "Dumbbell Hammer Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell hammer curl v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "dumbbell-incline-biceps-curl",
+      "name": "Dumbbell Incline Biceps Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell incline biceps curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-incline-hammer-curl",
+      "name": "Dumbbell Incline Hammer Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell incline hammer curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-incline-rear-lateral-raise",
+      "name": "Dumbbell Incline Rear Lateral Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Dumbbell incline rear lateral raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-incline-triceps-extension",
+      "name": "Dumbbell Incline Triceps Extension",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell incline triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-incline-y-raise",
+      "name": "Dumbbell Incline Y-Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Dumbbell Incline Y-Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "name": "Dumbbell Lateral Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell Lateral Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-lunge",
+      "name": "Dumbbell Lunge",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Dumbbell Lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-lying-external-shoulder-rotation",
+      "name": "Dumbbell Lying External Shoulder Rotation",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Dumbbell lying external shoulder rotation.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-neutral-grip-bench-press",
+      "name": "Dumbbell Neutral Grip Bench Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Dumbbell neutral grip bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-kickback",
+      "name": "Dumbbell One Arm Kickback",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell one arm kickback.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-lateral-raise-with-support",
+      "name": "Dumbbell One Arm Lateral Raise with Support",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell one arm lateral raise with support.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-reverse-fly",
+      "name": "Dumbbell One-Arm Reverse Fly",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Dumbbell One-Arm Reverse Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-reverse-wrist-curl",
+      "name": "Dumbbell One Arm Reverse Wrist Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Dumbbell one arm reverse wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-shoulder-press",
+      "name": "Dumbbell One Arm Shoulder Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell one arm shoulder press.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-snatch",
+      "name": "Dumbbell One Arm Snatch",
+      "equipment": "dumbbell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Dumbbell one arm snatch.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-one-arm-wrist-curl",
+      "name": "Dumbbell One Arm Wrist Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Dumbbell one arm wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-overhead-triceps-extension",
+      "name": "Dumbbell Overhead Triceps Extension",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell Overhead Triceps Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-preacher-curl",
+      "name": "Dumbbell Preacher Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell Preacher Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-pullover",
+      "name": "Dumbbell Pullover",
+      "equipment": "dumbbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Dumbbell Pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-push-press",
+      "name": "Dumbbell Push Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell push press.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-rear-delt-raise",
+      "name": "Dumbbell Rear Delt Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Dumbbell rear delt raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-rear-delt-row",
+      "name": "Dumbbell Rear Delt Row",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Dumbbell rear delt row_shoulder.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-reverse-grip-incline-bench-two-arm-row",
+      "name": "Dumbbell Reverse Grip Incline Bench Two Arm Row",
+      "equipment": "dumbbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Dumbbell reverse grip incline bench two arm row.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-reverse-lunge",
+      "name": "Dumbbell Reverse Lunge",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Dumbbell Reverse Lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-reverse-preacher-curl",
+      "name": "Dumbbell Reverse Preacher Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell reverse preacher curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-reverse-spider-curl",
+      "name": "Dumbbell Reverse Spider Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell Reverse Spider Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-reverse-wrist-curl",
+      "name": "Dumbbell Reverse Wrist Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Dumbbell Reverse Wrist Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-romanian-deadlift",
+      "name": "Dumbbell Romanian Deadlift",
+      "equipment": "dumbbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Dumbbell Romanian Deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-row",
+      "name": "Dumbbell Row",
+      "equipment": "dumbbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Dumbbell Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-bicep-curl",
+      "name": "Dumbbell Seated Bicep Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell seated bicep curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-calf-raise",
+      "name": "Dumbbell Seated Calf Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Dumbbell Seated Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-lateral-raise",
+      "name": "Dumbbell Seated Lateral Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell seated lateral raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-neutral-wrist-curl",
+      "name": "Dumbbell Seated Neutral Wrist Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Dumbbell seated neutral wrist curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-one-leg-calf-raise",
+      "name": "Dumbbell Seated One Leg Calf Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Dumbbell seated one leg calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-shoulder-press-parallel-grip",
+      "name": "Dumbbell Seated Shoulder Press (Parallel Grip)",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell seated shoulder press (parallel grip).png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-seated-triceps-extension",
+      "name": "Dumbbell Seated Triceps Extension",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell seated triceps extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": "Dumbbell Shoulder Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell Shoulder Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-shrug",
+      "name": "Dumbbell Shrug",
+      "equipment": "dumbbell",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Dumbbell Shrug.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-side-bend",
+      "name": "Dumbbell Side Bend",
+      "equipment": "dumbbell",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Dumbbell side bend.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-single-arm-overhead-carry",
+      "name": "Dumbbell Single Arm Overhead Carry",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Dumbbell single arm overhead carry.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-single-leg-calf-raise",
+      "name": "Dumbbell Single Leg Calf Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Dumbbell single leg calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-single-leg-deadlift-with-step-box-support",
+      "name": "Dumbbell Single Leg Deadlift with Step Box Support",
+      "equipment": "dumbbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Dumbbell single leg deadlift with stepbox support.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-skull-crusher",
+      "name": "Dumbbell Skull Crusher",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell Skull Crusher.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-squat",
+      "name": "Dumbbell Squat",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Dumbbell Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-standing-biceps-curl",
+      "name": "Dumbbell Standing Biceps Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell standing biceps curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-standing-calf-raise",
+      "name": "Dumbbell Standing Calf Raise",
+      "equipment": "dumbbell",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Dumbbell standing calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-step-up",
+      "name": "Dumbbell Step-Up",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Dumbbell Step-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-step-up-lunge",
+      "name": "Dumbbell Step-Up Lunge",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Dumbbell Step-Up Lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-stiff-leg-deadlift",
+      "name": "Dumbbell Stiff Leg Deadlift",
+      "equipment": "dumbbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Dumbbell stiff leg deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-straight-arm-pullover",
+      "name": "Dumbbell Straight Arm Pullover",
+      "equipment": "dumbbell",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Dumbbell straight arm pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-triceps-kickback",
+      "name": "Dumbbell Triceps Kickback",
+      "equipment": "dumbbell",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Dumbbell Triceps Kickback.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-upright-row",
+      "name": "Dumbbell Upright Row",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "image": "Dumbbell upright row.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-wrist-curl",
+      "name": "Dumbbell Wrist Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Dumbbell Wrist Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "dumbbell-zottman-curl",
+      "name": "Dumbbell Zottman Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Dumbbell Zottman Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-bar-close-grip-bench-press",
+      "name": "EZ-Bar Close-Grip Bench Press",
+      "equipment": "ez_bar",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Ez-bar close-grip bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-bar-curl",
+      "name": "EZ-Bar Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "EZ-Bar Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-bar-lying-triceps-extension",
+      "name": "EZ-Bar Lying Triceps Extension",
+      "equipment": "ez_bar",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "EZ-Bar Lying Triceps Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-bar-spider-curl",
+      "name": "EZ-Bar Spider Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "EZ-Bar Spider Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-bar-standing-french-press",
+      "name": "EZ Bar Standing French Press",
+      "equipment": "ez_bar",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Ez bar standing french press.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-barbell-close-grip-curl",
+      "name": "EZ Barbell Close-Grip Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Ez barbell close-grip curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-barbell-close-grip-preacher-curl",
+      "name": "EZ Barbell Close Grip Preacher Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Ez barbell close grip preacher curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-barbell-reverse-grip-curl",
+      "name": "EZ Barbell Reverse Grip Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Ez barbell reverse grip curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "ez-barbell-spider-curl",
+      "name": "EZ Barbell Spider Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Ez barbell spider curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "farmer-s-walk",
+      "name": "Farmer's Walk",
+      "equipment": "dumbbell",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Farmer's Walk.png",
+      "needs_review": false
+    },
+    {
+      "id": "flutter-kicks",
+      "name": "Flutter Kicks",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Flutter kicks.png",
+      "needs_review": false
+    },
+    {
+      "id": "forward-lunge",
+      "name": "Forward Lunge",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Forward Lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "front-lever",
+      "name": "Front Lever",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Front lever.png",
+      "needs_review": false
+    },
+    {
+      "id": "front-plank-with-twist",
+      "name": "Front Plank with Twist",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "obliques"
+      ],
+      "image": "Front plank with twist.png",
+      "needs_review": false
+    },
+    {
+      "id": "front-squat",
+      "name": "Front Squat",
+      "equipment": "barbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Front Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Glute Bridge",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Glute Bridge.png",
+      "needs_review": false
+    },
+    {
+      "id": "glute-bridge-march",
+      "name": "Glute Bridge March",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Glute Bridge March.png",
+      "needs_review": false
+    },
+    {
+      "id": "glute-ham-raise",
+      "name": "Glute Ham Raise",
+      "equipment": "machine",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Glute Ham Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "goblet-squat",
+      "name": "Goblet Squat",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Goblet Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "good-morning",
+      "name": "Good Morning",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Good Morning.png",
+      "needs_review": false
+    },
+    {
+      "id": "hack-squat",
+      "name": "Hack Squat",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Hack Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Hammer Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Hammer Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "handstand",
+      "name": "Handstand",
+      "equipment": "calisthenics",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps",
+        "traps"
+      ],
+      "image": "Handstand.png",
+      "needs_review": false
+    },
+    {
+      "id": "handstand-push-up",
+      "name": "Handstand Push-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps",
+        "traps"
+      ],
+      "image": "Handstand push-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "hanging-knee-raise",
+      "name": "Hanging Knee Raise",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Hanging Knee Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Hanging Leg Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "hanging-pike",
+      "name": "Hanging Pike",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Hanging pike.png",
+      "needs_review": false
+    },
+    {
+      "id": "hanging-straight-leg-raise",
+      "name": "Hanging Straight Leg Raise",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Hanging straight leg raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "high-to-low-cable-fly",
+      "name": "High to Low Cable Fly",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "High to Low Cable Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "hip-abduction-machine",
+      "name": "Hip Abduction Machine",
+      "equipment": "machine",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Hip Abduction Machine.png",
+      "needs_review": false
+    },
+    {
+      "id": "hip-raise-bent-knee",
+      "name": "Hip Raise (Bent Knee)",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Hip raise (bent knee).png",
+      "needs_review": true
+    },
+    {
+      "id": "hug-knees-to-chest",
+      "name": "Hug Knees to Chest",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Hug keens to chest.png",
+      "needs_review": false
+    },
+    {
+      "id": "hyperextension-on-bench",
+      "name": "Hyperextension (on Bench)",
+      "equipment": "machine",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Hyperextension (on bench).png",
+      "needs_review": false
+    },
+    {
+      "id": "inchworm",
+      "name": "Inchworm",
+      "equipment": "bodyweight",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Inchworm.png",
+      "needs_review": false
+    },
+    {
+      "id": "incline-barbell-bench-press",
+      "name": "Incline Barbell Bench Press",
+      "equipment": "barbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Incline Barbell Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "incline-dumbbell-bench-press",
+      "name": "Incline Dumbbell Bench Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Incline Dumbbell Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": "Incline Dumbbell Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Incline Dumbbell Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "incline-dumbbell-fly",
+      "name": "Incline Dumbbell Fly",
+      "equipment": "dumbbell",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Incline Dumbbell Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "incline-push-up",
+      "name": "Incline Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Incline push-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "inverse-leg-curl-bench-support",
+      "name": "Inverse Leg Curl (Bench Support)",
+      "equipment": "bodyweight",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Inverse leg curl (bench support).png",
+      "needs_review": false
+    },
+    {
+      "id": "inverted-row",
+      "name": "Inverted Row",
+      "equipment": "calisthenics",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Inverted row.png",
+      "needs_review": false
+    },
+    {
+      "id": "inverted-row-bent-knees",
+      "name": "Inverted Row Bent Knees",
+      "equipment": "calisthenics",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Inverted row bent knees.png",
+      "needs_review": false
+    },
+    {
+      "id": "jump-squat",
+      "name": "Jump Squat",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Jump squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-alternating-renegade-row",
+      "name": "Kettlebell Alternating Renegade Row",
+      "equipment": "kettlebell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Kettlebell alternating renegade row.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-front-squat",
+      "name": "Kettlebell Front Squat",
+      "equipment": "kettlebell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Kettlebell front squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-goblet-squat",
+      "name": "Kettlebell Goblet Squat",
+      "equipment": "kettlebell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Kettlebell Goblet Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-hang-clean",
+      "name": "Kettlebell Hang Clean",
+      "equipment": "kettlebell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Kettlebell hang clean.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-one-arm-clean-and-jerk",
+      "name": "Kettlebell One Arm Clean and Jerk",
+      "equipment": "kettlebell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Kettlebell one arm clean and jerk.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-one-arm-row",
+      "name": "Kettlebell One Arm Row",
+      "equipment": "kettlebell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Kettlebell one arm row.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-one-arm-snatch",
+      "name": "Kettlebell One Arm Snatch",
+      "equipment": "kettlebell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Kettlebell one arm snatch.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-sumo-high-pull",
+      "name": "Kettlebell Sumo High Pull",
+      "equipment": "kettlebell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "traps",
+        "glutes"
+      ],
+      "image": "Kettlebell sumo high pull.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "equipment": "kettlebell",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings",
+        "lower_back"
+      ],
+      "image": "Kettlebell Swing.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-thruster",
+      "name": "Kettlebell Thruster",
+      "equipment": "kettlebell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Kettlebell thruster.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-turkish-get-up",
+      "name": "Kettlebell Turkish Get-Up",
+      "equipment": "kettlebell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Kettlebell Turkish Get-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "kettlebell-windmill",
+      "name": "Kettlebell Windmill",
+      "equipment": "kettlebell",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Kettlebell windmill.png",
+      "needs_review": false
+    },
+    {
+      "id": "kneeling-machine-leg-curl",
+      "name": "Kneeling Machine Leg Curl",
+      "equipment": "machine",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Kneeling Machine Leg Cur.png",
+      "needs_review": false
+    },
+    {
+      "id": "kneeling-push-up",
+      "name": "Kneeling Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Kneeling push-up (male).png",
+      "needs_review": false
+    },
+    {
+      "id": "l-sit-on-floor",
+      "name": "L-Sit on Floor",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "L-sit on floor.png",
+      "needs_review": false
+    },
+    {
+      "id": "landmine-180",
+      "name": "Landmine 180",
+      "equipment": "barbell",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Landmine 180.png",
+      "needs_review": false
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Lat Pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "leg-extension",
+      "name": "Leg Extension",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Leg Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Leg Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Leg Press Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "leg-pull-in-flat-bench",
+      "name": "Leg Pull in Flat Bench",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Leg pull in flat bench.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-assisted-chin-up",
+      "name": "Lever Assisted Chin-Up",
+      "equipment": "machine",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Lever assisted chin-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-back-extension",
+      "name": "Lever Back Extension",
+      "equipment": "machine",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Lever back extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-bent-over-row",
+      "name": "Lever Bent Over Row",
+      "equipment": "machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Lever bent over row.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-bicep-curl",
+      "name": "Lever Bicep Curl",
+      "equipment": "machine",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Lever bicep curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-calf-press",
+      "name": "Lever Calf Press",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Lever calf press.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-chest-press",
+      "name": "Lever Chest Press",
+      "equipment": "machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Lever chest press.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-donkey-calf-raise",
+      "name": "Lever Donkey Calf Raise",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Lever donkey calf raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-front-pulldown",
+      "name": "Lever Front Pulldown",
+      "equipment": "machine",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Lever front pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-hammer-grip-preacher-curl",
+      "name": "Lever Hammer Grip Preacher Curl",
+      "equipment": "machine",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Lever hammer grip preacher curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-high-row",
+      "name": "Lever High Row",
+      "equipment": "machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Lever high row.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-horizontal-one-leg-press",
+      "name": "Lever Horizontal One Leg Press",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Lever horizontal one leg press.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-incline-chest-press-v2",
+      "name": "Lever Incline Chest Press",
+      "equipment": "machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Lever incline chest press v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "lever-lying-two-one-leg-curl",
+      "name": "Lever Lying Two-One Leg Curl",
+      "equipment": "machine",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Lever lying two-one leg curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-military-press",
+      "name": "Lever Military Press",
+      "equipment": "machine",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Lever military press.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-narrow-grip-seated-row",
+      "name": "Lever Narrow-Grip Seated Row",
+      "equipment": "machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Lever Narrow-Grip Seated Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-pullover",
+      "name": "Lever Pullover",
+      "equipment": "machine",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Lever pullover.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-reverse-t-bar-row",
+      "name": "Lever Reverse T-Bar Row",
+      "equipment": "machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Lever Reverse T-Bar Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-seated-calf-press",
+      "name": "Lever Seated Calf Press",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Lever Seated Calf Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-seated-crunch-chest-pad",
+      "name": "Lever Seated Crunch (Chest Pad)",
+      "equipment": "machine",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Lever seated crunch (chest pad).png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-seated-reverse-fly-parallel-grip",
+      "name": "Lever Seated Reverse Fly (Parallel Grip)",
+      "equipment": "machine",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Lever seated reverse fly (parallel grip).png",
+      "needs_review": false
+    },
+    {
+      "id": "lever-shrug",
+      "name": "Lever Shrug",
+      "equipment": "machine",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Lever shrug.png",
+      "needs_review": false
+    },
+    {
+      "id": "low-to-high-cable-fly",
+      "name": "Low to High Cable Fly",
+      "equipment": "cable",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Low to High Cable Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "lunge-with-jump",
+      "name": "Lunge with Jump",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Lunge with jump.png",
+      "needs_review": false
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "equipment": "machine",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Lying Leg Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "lying-leg-hip-raise",
+      "name": "Lying Leg-Hip Raise",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Lying leg-hip raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "lying-leg-raise",
+      "name": "Lying Leg Raise",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Lying Leg Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "equipment": "machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Machine Chest Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-crunch",
+      "name": "Machine Crunch",
+      "equipment": "machine",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Machine Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-glute-kickback",
+      "name": "Machine Glute Kickback",
+      "equipment": "machine",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Machine Glute Kickback.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-lateral-raise",
+      "name": "Machine Lateral Raise",
+      "equipment": "machine",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Machine Lateral Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "equipment": "machine",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Machine Preacher Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-row",
+      "name": "Machine Row",
+      "equipment": "machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Machine Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-shoulder-press",
+      "name": "Machine Shoulder Press",
+      "equipment": "machine",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Machine Shoulder Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-standing-calf-raise",
+      "name": "Machine Standing Calf Raise",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Machine Standing Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-t-bar-row",
+      "name": "Machine T-Bar Row",
+      "equipment": "machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Machine T-Bar Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "machine-triceps-extension",
+      "name": "Machine Triceps Extension",
+      "equipment": "machine",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Machine Triceps Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "medicine-ball-chest-pass",
+      "name": "Medicine Ball Chest Pass",
+      "equipment": "medicine_ball",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Medicine ball chest pass.png",
+      "needs_review": false
+    },
+    {
+      "id": "medicine-ball-overhead-slam",
+      "name": "Medicine Ball Overhead Slam",
+      "equipment": "medicine_ball",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Medicine ball overhead slam.png",
+      "needs_review": false
+    },
+    {
+      "id": "monster-walk",
+      "name": "Monster Walk",
+      "equipment": "bodyweight",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Monster walk.png",
+      "needs_review": false
+    },
+    {
+      "id": "mountain-climber",
+      "name": "Mountain Climber",
+      "equipment": "bodyweight",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Mountain Climber.png",
+      "needs_review": false
+    },
+    {
+      "id": "muscle-up",
+      "name": "Muscle Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Muscle up.png",
+      "needs_review": false
+    },
+    {
+      "id": "neutral-grip-lat-pulldown",
+      "name": "Neutral Grip Lat Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Neutral Grip Lat Pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "neutral-grip-pull-up",
+      "name": "Neutral Grip Pull-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Neutral Grip Pull-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "oblique-crunches-floor",
+      "name": "Oblique Crunches Floor",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Oblique crunches floor.png",
+      "needs_review": false
+    },
+    {
+      "id": "overhead-cable-triceps-extension",
+      "name": "Overhead Cable Triceps Extension",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Overhead Cable Triceps Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "pec-deck-fly",
+      "name": "Pec Deck Fly",
+      "equipment": "machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Pec Deck Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "pelvic-tilt-into-bridge",
+      "name": "Pelvic Tilt Into Bridge",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Pelvic tilt into bridge.png",
+      "needs_review": false
+    },
+    {
+      "id": "pendlay-row",
+      "name": "Pendlay Row",
+      "equipment": "barbell",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Pendlay Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "power-clean",
+      "name": "Power Clean",
+      "equipment": "barbell",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Power clean.png",
+      "needs_review": false
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher Curl",
+      "equipment": "ez_bar",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Preacher Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "prone-back-extension",
+      "name": "Prone Back Extension",
+      "equipment": "bodyweight",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Prone Back Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "pull-up",
+      "name": "Pull-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Pull-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "push-up",
+      "name": "Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Push-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "push-up-plus",
+      "name": "Push-Up Plus",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "shoulders",
+        "serratus"
+      ],
+      "image": "Push-up plus.png",
+      "needs_review": false
+    },
+    {
+      "id": "push-up-to-side-plank",
+      "name": "Push-Up to Side Plank",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Push-up to side plank.png",
+      "needs_review": false
+    },
+    {
+      "id": "push-up-wall",
+      "name": "Push-Up (Wall)",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Push-up (wall).png",
+      "needs_review": false
+    },
+    {
+      "id": "rack-pull",
+      "name": "Rack Pull",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back",
+        "traps"
+      ],
+      "image": "Rack Pull.png",
+      "needs_review": false
+    },
+    {
+      "id": "rear-delt-dumbbell-fly",
+      "name": "Rear Delt Dumbbell Fly",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Rear Delt Dumbbell Fly.png",
+      "needs_review": false
+    },
+    {
+      "id": "resistance-band-leg-extension",
+      "name": "Resistance Band Leg Extension",
+      "equipment": "resistance_band",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Resistance band leg extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "resistance-band-seated-biceps-curl",
+      "name": "Resistance Band Seated Biceps Curl",
+      "equipment": "resistance_band",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Resistance band seated biceps curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "resistance-band-seated-chest-press",
+      "name": "Resistance Band Seated Chest Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Resistance band seated chest press.png",
+      "needs_review": false
+    },
+    {
+      "id": "resistance-band-seated-hip-abduction",
+      "name": "Resistance Band Seated Hip Abduction",
+      "equipment": "resistance_band",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Resistance band seated hip abduction.png",
+      "needs_review": false
+    },
+    {
+      "id": "resistance-band-seated-shoulder-press",
+      "name": "Resistance Band Seated Shoulder Press",
+      "equipment": "resistance_band",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Resistance band seated shoulder press.png",
+      "needs_review": false
+    },
+    {
+      "id": "resistance-band-seated-straight-back-row",
+      "name": "Resistance Band Seated Straight Back Row",
+      "equipment": "resistance_band",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Resistance band seated straight back row.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-barbell-curl",
+      "name": "Reverse Barbell Curl",
+      "equipment": "barbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Reverse Barbell Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-crunch",
+      "name": "Reverse Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Reverse Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-grip-machine-lat-pulldown",
+      "name": "Reverse-Grip Machine Lat Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Reverse-Grip Machine Lat Pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-grip-triceps-pushdown",
+      "name": "Reverse Grip Triceps Pushdown",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Reverse Grip Triceps Pushdow.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-hyper-on-flat-bench",
+      "name": "Reverse Hyper on Flat Bench",
+      "equipment": "bodyweight",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Reverse hyper on flat bench.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-hyperextension",
+      "name": "Reverse Hyperextension",
+      "equipment": "machine",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Reverse Hyperextension.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-pec-deck",
+      "name": "Reverse Pec Deck",
+      "equipment": "machine",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Reverse Pec Deck.png",
+      "needs_review": false
+    },
+    {
+      "id": "reverse-plank-with-leg-lift",
+      "name": "Reverse Plank with Leg Lift",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings",
+        "lower_back"
+      ],
+      "image": "Reverse plank with leg lift.png",
+      "needs_review": false
+    },
+    {
+      "id": "ring-dips",
+      "name": "Ring Dips",
+      "equipment": "suspension",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Ring dips.png",
+      "needs_review": false
+    },
+    {
+      "id": "roller-reverse-crunch",
+      "name": "Roller Reverse Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Roller Reverse Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Romanian Deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "rope-climb",
+      "name": "Rope Climb",
+      "equipment": "cable",
+      "primary_muscle": "full_body",
+      "secondary_muscles": [],
+      "image": "Rope climb.png",
+      "needs_review": false
+    },
+    {
+      "id": "rope-hammer-curl",
+      "name": "Rope Hammer Curl",
+      "equipment": "cable",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Rope Hammer Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "rope-triceps-pushdown",
+      "name": "Rope Triceps Pushdown",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Rope Triceps Pushdown.png",
+      "needs_review": false
+    },
+    {
+      "id": "russian-twist",
+      "name": "Russian Twist",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Russian Twist.png",
+      "needs_review": false
+    },
+    {
+      "id": "scapular-pull-up",
+      "name": "Scapular Pull-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats"
+      ],
+      "image": "Scapular pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "seated-barbell-shoulder-press",
+      "name": "Seated Barbell Shoulder Press",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Seated Barbell Shoulder Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Seated Cable Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Seated Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "seated-dumbbell-shoulder-press",
+      "name": "Seated Dumbbell Shoulder Press",
+      "equipment": "dumbbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Seated Dumbbell Shoulder Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "equipment": "machine",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Seated Leg Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "seated-leg-raise",
+      "name": "Seated Leg Raise",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Seated leg raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "shoulder-tap",
+      "name": "Shoulder Tap",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Shoulder tap.png",
+      "needs_review": false
+    },
+    {
+      "id": "side-bridge-hip-abduction",
+      "name": "Side Bridge Hip Abduction",
+      "equipment": "bodyweight",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Side bridge hip abduction.png",
+      "needs_review": false
+    },
+    {
+      "id": "side-lying-hip-abduction",
+      "name": "Side-Lying Hip Abduction",
+      "equipment": "bodyweight",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Side-Lying Hip Abduction.png",
+      "needs_review": false
+    },
+    {
+      "id": "side-plank",
+      "name": "Side Plank",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Side Plank.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-arm-cable-lateral-raise",
+      "name": "Single Arm Cable Lateral Raise",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Single Arm Cable Lateral Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-arm-cable-pushdown",
+      "name": "Single Arm Cable Pushdown",
+      "equipment": "cable",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Single Arm Cable Pushdown.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-arm-dumbbell-triceps-extension",
+      "name": "Single Arm Dumbbell Triceps Extension",
+      "equipment": "bodyweight",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Single Arm Dumbbell Triceps Extension.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-arm-lat-pulldown",
+      "name": "Single Arm Lat Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Single Arm Lat Pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-arm-push-up",
+      "name": "Single Arm Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Single arm push-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-leg-calf-raise",
+      "name": "Single Leg Calf Raise",
+      "equipment": "bodyweight",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Single Leg Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "name": "Single Leg Glute Bridge",
+      "equipment": "bodyweight",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Single Leg Glute Bridge.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-leg-press",
+      "name": "Single Leg Press",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Single Leg Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "name": "Single Leg Romanian Deadlift",
+      "equipment": "bodyweight",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Single Leg Romanian Deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "single-leg-squat-pistol",
+      "name": "Single Leg Squat (Pistol)",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Single leg squat (pistol) male.png",
+      "needs_review": false
+    },
+    {
+      "id": "sissy-squat",
+      "name": "Sissy Squat",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Sissy Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "sit-up",
+      "name": "Sit-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Sit-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "sit-up-with-arms-on-chest",
+      "name": "Sit-Up with Arms on Chest",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Sit-up with arms on chest.png",
+      "needs_review": false
+    },
+    {
+      "id": "ski-ergometer",
+      "name": "Ski Ergometer",
+      "equipment": "cardio_machine",
+      "primary_muscle": "cardio",
+      "secondary_muscles": [],
+      "image": "Ski ergomete.png",
+      "needs_review": false
+    },
+    {
+      "id": "sled-45deg-calf-press",
+      "name": "Sled 45° Calf Press",
+      "equipment": "machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Sled 45в° calf press.png",
+      "needs_review": false
+    },
+    {
+      "id": "sled-45deg-leg-press-side-view",
+      "name": "Sled 45° Leg Press",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Sled 45° leg press (side pov).png",
+      "needs_review": false,
+      "view": "side"
+    },
+    {
+      "id": "sled-closer-hack-squat",
+      "name": "Sled Closer Hack Squat",
+      "equipment": "machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Sled closer hack squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-bench-press",
+      "name": "Smith Bench Press",
+      "equipment": "smith_machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Smith bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-bent-knee-good-morning",
+      "name": "Smith Bent Knee Good Morning",
+      "equipment": "smith_machine",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Smith bent knee good morning.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-bent-over-row",
+      "name": "Smith Bent Over Row",
+      "equipment": "smith_machine",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Smith bent over row.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-close-grip-bench-press",
+      "name": "Smith Close-Grip Bench Press",
+      "equipment": "smith_machine",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Smith Close-Grip Bench Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-decline-bench-press",
+      "name": "Smith Decline Bench Press",
+      "equipment": "smith_machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Smith decline bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-full-squat",
+      "name": "Smith Full Squat",
+      "equipment": "smith_machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Smith full squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-hack-squat",
+      "name": "Smith Hack Squat",
+      "equipment": "smith_machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Smith hack squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-hip-raise",
+      "name": "Smith Hip Raise",
+      "equipment": "smith_machine",
+      "primary_muscle": "glutes",
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "image": "Smith hip raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-incline-bench-press",
+      "name": "Smith Incline Bench Press",
+      "equipment": "smith_machine",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Smith incline bench press.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "equipment": "smith_machine",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Smith Machine Calf Raise.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-machine-shrug",
+      "name": "Smith Machine Shrug",
+      "equipment": "smith_machine",
+      "primary_muscle": "traps",
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "image": "Smith Machine Shrug.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-machine-squat",
+      "name": "Smith Machine Squat",
+      "equipment": "smith_machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Smith Machine Squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-seated-shoulder-press",
+      "name": "Smith Seated Shoulder Press",
+      "equipment": "smith_machine",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Smith seated shoulder press.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-single-leg-split-squat",
+      "name": "Smith Single Leg Split Squat",
+      "equipment": "smith_machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Smith single leg split squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "smith-sumo-squat",
+      "name": "Smith Sumo Squat",
+      "equipment": "smith_machine",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Smith sumo squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "spider-curl",
+      "name": "Spider Curl",
+      "equipment": "dumbbell",
+      "primary_muscle": "biceps",
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "image": "Spider Curl.png",
+      "needs_review": false
+    },
+    {
+      "id": "spine-twist",
+      "name": "Spine Twist",
+      "equipment": "bodyweight",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "lower_back"
+      ],
+      "image": "Spine twist.png",
+      "needs_review": true
+    },
+    {
+      "id": "split-squats",
+      "name": "Split Squats",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Split squats.png",
+      "needs_review": false
+    },
+    {
+      "id": "squat-to-overhead-reach",
+      "name": "Squat to Overhead Reach",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Squat to overhead reach.png",
+      "needs_review": false
+    },
+    {
+      "id": "standing-calf-raise-on-a-staircase",
+      "name": "Standing Calf Raise (on a Staircase)",
+      "equipment": "bodyweight",
+      "primary_muscle": "calves",
+      "secondary_muscles": [],
+      "image": "Standing calf raise (on a staircase).png",
+      "needs_review": false
+    },
+    {
+      "id": "standing-rope-rear-delt-row",
+      "name": "Standing Rope Rear Delt Row",
+      "equipment": "cable",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "upper_back"
+      ],
+      "image": "Standing Rope Rear Delt Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "stiff-leg-deadlift",
+      "name": "Stiff Leg Deadlift",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "image": "Stiff Leg Deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "name": "Straight Arm Pulldown",
+      "equipment": "cable",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Straight Arm Pulldown.png",
+      "needs_review": false
+    },
+    {
+      "id": "straight-leg-outer-hip-abductor",
+      "name": "Straight Leg Outer Hip Abductor",
+      "equipment": "bodyweight",
+      "primary_muscle": "hip_abductors",
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "image": "Straight leg outer hip abductor.png",
+      "needs_review": false
+    },
+    {
+      "id": "sumo-deadlift",
+      "name": "Sumo Deadlift",
+      "equipment": "barbell",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back",
+        "traps"
+      ],
+      "image": "Sumo Deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "suspended-push-up",
+      "name": "Suspended Push-Up",
+      "equipment": "suspension",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Suspended push-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "suspended-reverse-crunch",
+      "name": "Suspended Reverse Crunch",
+      "equipment": "suspension",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Suspended Reverse Crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "suspended-row",
+      "name": "Suspended Row",
+      "equipment": "suspension",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Suspended row.png",
+      "needs_review": false
+    },
+    {
+      "id": "suspended-split-squat",
+      "name": "Suspended Split Squat",
+      "equipment": "suspension",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Suspended split squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "three-quarter-sit-up",
+      "name": "Three-Quarter Sit-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Three-Quarter Sit-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "trap-bar-deadlift",
+      "name": "Trap Bar Deadlift",
+      "equipment": "trap_bar",
+      "primary_muscle": "hamstrings",
+      "secondary_muscles": [
+        "glutes",
+        "lower_back",
+        "traps"
+      ],
+      "image": "Trap bar deadlift.png",
+      "needs_review": false
+    },
+    {
+      "id": "triceps-dip",
+      "name": "Triceps Dip",
+      "equipment": "calisthenics",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Triceps Dip.png",
+      "needs_review": false
+    },
+    {
+      "id": "tuck-crunch",
+      "name": "Tuck Crunch",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Tuck crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "upright-row",
+      "name": "Upright Row",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "traps"
+      ],
+      "image": "Upright Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "upward-facing-dog",
+      "name": "Upward Facing Dog",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Upward facing dog.png",
+      "needs_review": false
+    },
+    {
+      "id": "v-sit-on-floor",
+      "name": "V-Sit on Floor",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "V-sit on floor.png",
+      "needs_review": false
+    },
+    {
+      "id": "v-up",
+      "name": "V-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "V-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "vertical-leg-raise-on-parallel-bars",
+      "name": "Vertical Leg Raise (on Parallel Bars)",
+      "equipment": "calisthenics",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Vertical leg raise (on parallel bars).png",
+      "needs_review": false
+    },
+    {
+      "id": "walking-lunge",
+      "name": "Walking Lunge",
+      "equipment": "dumbbell",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Walking Lunge.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-back-extension-on-ball",
+      "name": "Weighted Back Extension on Ball",
+      "equipment": "stability_equipment",
+      "primary_muscle": "lower_back",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Weighted Back Extension on Ball.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-cossack-squats",
+      "name": "Weighted Cossack Squats",
+      "equipment": "bodyweight",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Weighted cossack squats (male).png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-crunch",
+      "name": "Weighted Crunch",
+      "equipment": "plate",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Weighted crunch.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-plank",
+      "name": "Weighted Plank",
+      "equipment": "plate",
+      "primary_muscle": "abs",
+      "secondary_muscles": [
+        "hip_flexors"
+      ],
+      "image": "Weighted Plank.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-pull-up",
+      "name": "Weighted Pull-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Weighted pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-russian-twist",
+      "name": "Weighted Russian Twist",
+      "equipment": "plate",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Weighted Russian Twist.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-russian-twist-v2",
+      "name": "Weighted Russian Twist",
+      "equipment": "plate",
+      "primary_muscle": "obliques",
+      "secondary_muscles": [
+        "abs"
+      ],
+      "image": "Weighted russian twist v. 2.png",
+      "needs_review": false,
+      "variant": 2
+    },
+    {
+      "id": "weighted-sissy-squat",
+      "name": "Weighted Sissy Squat",
+      "equipment": "plate",
+      "primary_muscle": "quads",
+      "secondary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "image": "Weighted sissy squat.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-straight-bar-dip",
+      "name": "Weighted Straight Bar Dip",
+      "equipment": "calisthenics",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Weighted straight bar dip.png",
+      "needs_review": false
+    },
+    {
+      "id": "weighted-tricep-dips",
+      "name": "Weighted Tricep Dips",
+      "equipment": "calisthenics",
+      "primary_muscle": "triceps",
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "image": "Weighted tricep dips.png",
+      "needs_review": false
+    },
+    {
+      "id": "wide-grip-barbell-overhead-press",
+      "name": "Wide Grip Barbell Overhead Press",
+      "equipment": "barbell",
+      "primary_muscle": "shoulders",
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "image": "Wide Grip Barbell Overhead Press.png",
+      "needs_review": false
+    },
+    {
+      "id": "wide-grip-cable-row",
+      "name": "Wide Grip Cable Row",
+      "equipment": "cable",
+      "primary_muscle": "upper_back",
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "image": "Wide Grip Cable Row.png",
+      "needs_review": false
+    },
+    {
+      "id": "wide-grip-chest-dip-on-high-parallel-bars",
+      "name": "Wide-Grip Chest Dip on High Parallel Bars",
+      "equipment": "calisthenics",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Wide-grip chest dip on high parallel bars.png",
+      "needs_review": false
+    },
+    {
+      "id": "wide-grip-pull-up",
+      "name": "Wide Grip Pull-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Wide grip pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "wide-grip-rear-pull-up",
+      "name": "Wide Grip Rear Pull-Up",
+      "equipment": "calisthenics",
+      "primary_muscle": "lats",
+      "secondary_muscles": [
+        "biceps",
+        "upper_back"
+      ],
+      "image": "Wide grip rear pull-up.png",
+      "needs_review": false
+    },
+    {
+      "id": "wide-push-up",
+      "name": "Wide Push-Up",
+      "equipment": "bodyweight",
+      "primary_muscle": "chest",
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "image": "Wide Push-Up.png",
+      "needs_review": false
+    },
+    {
+      "id": "wind-sprints",
+      "name": "Wind Sprints",
+      "equipment": "bodyweight",
+      "primary_muscle": "cardio",
+      "secondary_muscles": [],
+      "image": "Wind sprints.png",
+      "needs_review": false
+    },
+    {
+      "id": "wrist-circles",
+      "name": "Wrist Circles",
+      "equipment": "bodyweight",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Wrist circles.png",
+      "needs_review": true
+    },
+    {
+      "id": "wrist-roller",
+      "name": "Wrist Roller",
+      "equipment": "bodyweight",
+      "primary_muscle": "forearms",
+      "secondary_muscles": [],
+      "image": "Wrist rollerer.png",
+      "needs_review": false
+    }
+  ]
+}
